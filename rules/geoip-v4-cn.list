@@ -3461,7 +3461,6 @@ IP-CIDR,211.154.128.0/17,no-resolve
 IP-CIDR,211.155.16.0/20,no-resolve
 IP-CIDR,211.155.32.0/19,no-resolve
 IP-CIDR,211.155.80.0/20,no-resolve
-IP-CIDR,211.155.128.0/19,no-resolve
 IP-CIDR,211.155.160.0/20,no-resolve
 IP-CIDR,211.155.176.0/22,no-resolve
 IP-CIDR,211.155.184.0/21,no-resolve
@@ -3676,6 +3675,7 @@ IP-CIDR,220.154.80.0/22,no-resolve
 IP-CIDR,220.154.84.0/23,no-resolve
 IP-CIDR,220.154.116.0/23,no-resolve
 IP-CIDR,220.154.128.0/20,no-resolve
+IP-CIDR,220.154.144.0/24,no-resolve
 IP-CIDR,220.154.147.0/24,no-resolve
 IP-CIDR,220.160.0.0/12,no-resolve
 IP-CIDR,220.176.0.0/14,no-resolve
